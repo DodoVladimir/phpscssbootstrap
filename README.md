@@ -1,2 +1,4 @@
-# phpscssbootstrap
-for php, scss, jquery, bootstrap
+# My Custom Theme
+Описание темы. Установка: 
+1. Скопируйте папку темы в `/wp-content/themes/`
+2. Активируйте в админ-панели
